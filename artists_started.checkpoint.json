@@ -1,0 +1,410 @@
+{
+  "Part Time||": {
+    "artist_name": "Part Time",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": null,
+    "started_where": "San Francisco",
+    "source": "musicbrainz"
+  },
+  "Night Tapes||": {
+    "artist_name": "Night Tapes",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": null,
+    "started_where": "London",
+    "source": "musicbrainz"
+  },
+  "Bonobo||": {
+    "artist_name": "Bonobo",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1976-03-30",
+    "started_where": "Leeds",
+    "source": "musicbrainz"
+  },
+  "Bajka||": {
+    "artist_name": "Bajka",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1978-12-25",
+    "started_where": "India",
+    "source": "musicbrainz"
+  },
+  "Funki Porcini||": {
+    "artist_name": "Funki Porcini",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1960-04-15",
+    "started_where": "London",
+    "source": "musicbrainz"
+  },
+  "UNKLE||": {
+    "artist_name": "UNKLE",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "1994",
+    "started_where": "London",
+    "source": "musicbrainz"
+  },
+  "Liela Moss||": {
+    "artist_name": "Liela Moss",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": null,
+    "started_where": null,
+    "source": "musicbrainz"
+  },
+  "Massive Attack||": {
+    "artist_name": "Massive Attack",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "1987",
+    "started_where": "Bristol",
+    "source": "musicbrainz"
+  },
+  "Babatunde Adebimpe||": {
+    "artist_name": "Babatunde Adebimpe",
+    "spotify_artist_id": null,
+    "type": null,
+    "started_when": null,
+    "started_where": null,
+    "source": "unknown"
+  },
+  "Lexer||": {
+    "artist_name": "Lexer",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": null,
+    "started_where": "Germany",
+    "source": "musicbrainz"
+  },
+  "Fran||": {
+    "artist_name": "Fran",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1979",
+    "started_where": "Berlin",
+    "source": "musicbrainz"
+  },
+  "Aphex Twin||": {
+    "artist_name": "Aphex Twin",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1971-08-18",
+    "started_where": "Limerick",
+    "source": "musicbrainz"
+  },
+  "Ian Asher||": {
+    "artist_name": "Ian Asher",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": null,
+    "started_where": "United States",
+    "source": "musicbrainz"
+  },
+  "Phantogram||": {
+    "artist_name": "Phantogram",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2007",
+    "started_where": "Greenwich",
+    "source": "musicbrainz"
+  },
+  "Thundercat||": {
+    "artist_name": "Thundercat",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1984-10-19",
+    "started_where": "Los Angeles",
+    "source": "musicbrainz"
+  },
+  "Purity Ring||": {
+    "artist_name": "Purity Ring",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2010",
+    "started_where": "Edmonton",
+    "source": "musicbrainz"
+  },
+  "The Black Keys||": {
+    "artist_name": "The Black Keys",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2001",
+    "started_where": "Akron",
+    "source": "musicbrainz"
+  },
+  "Bear McCreary||": {
+    "artist_name": "Bear McCreary",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1979-02-17",
+    "started_where": "Fort Lauderdale",
+    "source": "musicbrainz"
+  },
+  "Jimmy Ruffin||": {
+    "artist_name": "Jimmy Ruffin",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1936-05-07",
+    "started_where": "Collinsville",
+    "source": "musicbrainz"
+  },
+  "Sierra Ferrell||": {
+    "artist_name": "Sierra Ferrell",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1988-08-03",
+    "started_where": "Charleston",
+    "source": "musicbrainz"
+  },
+  "Billy Strings||": {
+    "artist_name": "Billy Strings",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1992-10-03",
+    "started_where": "Lansing",
+    "source": "musicbrainz"
+  },
+  "Frédéric Chopin||": {
+    "artist_name": "Frédéric Chopin",
+    "spotify_artist_id": null,
+    "type": "human",
+    "started_when": null,
+    "started_where": null,
+    "source": "wikidata"
+  },
+  "Vladimir Feltsman||": {
+    "artist_name": "Vladimir Feltsman",
+    "spotify_artist_id": null,
+    "type": "human",
+    "started_when": null,
+    "started_where": null,
+    "source": "wikidata"
+  },
+  "The Revivalists||": {
+    "artist_name": "The Revivalists",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2007",
+    "started_where": "New Orleans",
+    "source": "musicbrainz"
+  },
+  "Poolside||": {
+    "artist_name": "Poolside",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2011",
+    "started_where": "Los Angeles",
+    "source": "musicbrainz"
+  },
+  "The 1975||": {
+    "artist_name": "The 1975",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2002",
+    "started_where": "Manchester",
+    "source": "musicbrainz"
+  },
+  "Caroline Rose||": {
+    "artist_name": "Caroline Rose",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1989-10-19",
+    "started_where": "Long Island",
+    "source": "musicbrainz"
+  },
+  "Unknown Mortal Orchestra||": {
+    "artist_name": "Unknown Mortal Orchestra",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2010",
+    "started_where": "Auckland",
+    "source": "musicbrainz"
+  },
+  "DARKSIDE||": {
+    "artist_name": "DARKSIDE",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2011",
+    "started_where": "Providence",
+    "source": "musicbrainz"
+  },
+  "Orgone||": {
+    "artist_name": "Orgone",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "1999",
+    "started_where": "Los Angeles",
+    "source": "musicbrainz"
+  },
+  "BØRNS||": {
+    "artist_name": "BØRNS",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1992-01-07",
+    "started_where": "Grand Haven",
+    "source": "musicbrainz"
+  },
+  "Miami Horror||": {
+    "artist_name": "Miami Horror",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2007",
+    "started_where": "Melbourne",
+    "source": "musicbrainz"
+  },
+  "Broken Social Scene||": {
+    "artist_name": "Broken Social Scene",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "1999",
+    "started_where": "Toronto",
+    "source": "musicbrainz"
+  },
+  "Disclosure||": {
+    "artist_name": "Disclosure",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2010",
+    "started_where": "Reigate",
+    "source": "musicbrainz"
+  },
+  "Sam Smith||": {
+    "artist_name": "Sam Smith",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1992-05-19",
+    "started_where": "London",
+    "source": "musicbrainz"
+  },
+  "Patrick Hernandez||": {
+    "artist_name": "Patrick Hernandez",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1949-04-06",
+    "started_where": "Le Blanc-Mesnil",
+    "source": "musicbrainz"
+  },
+  "Remi Wolf||": {
+    "artist_name": "Remi Wolf",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1996-02-02",
+    "started_where": "Palo Alto",
+    "source": "musicbrainz"
+  },
+  "Goldie Boutilier||": {
+    "artist_name": "Goldie Boutilier",
+    "spotify_artist_id": null,
+    "type": null,
+    "started_when": null,
+    "started_where": null,
+    "source": "musicbrainz"
+  },
+  "Lola Young||": {
+    "artist_name": "Lola Young",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "2001-01-04",
+    "started_where": "Croydon",
+    "source": "musicbrainz"
+  },
+  "Electric Light Orchestra||": {
+    "artist_name": "Electric Light Orchestra",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "1970",
+    "started_where": "Birmingham",
+    "source": "musicbrainz"
+  },
+  "Andrew Lloyd Webber||": {
+    "artist_name": "Andrew Lloyd Webber",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1948-03-22",
+    "started_where": "Kensington",
+    "source": "musicbrainz"
+  },
+  "JPEGMAFIA||": {
+    "artist_name": "JPEGMAFIA",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1989-10-22",
+    "started_where": "Flatbush",
+    "source": "musicbrainz"
+  },
+  "IDK||": {
+    "artist_name": "IDK",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1992-05-24",
+    "started_where": "London",
+    "source": "musicbrainz"
+  },
+  "Denzel Curry||": {
+    "artist_name": "Denzel Curry",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1995-02-16",
+    "started_where": "Carol City",
+    "source": "musicbrainz"
+  },
+  "Samantha Fish||": {
+    "artist_name": "Samantha Fish",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1989-01-30",
+    "started_where": "Kansas City",
+    "source": "musicbrainz"
+  },
+  "Rainbow Kitten Surprise||": {
+    "artist_name": "Rainbow Kitten Surprise",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2013",
+    "started_where": "North Carolina",
+    "source": "musicbrainz"
+  },
+  "Tash Sultana||": {
+    "artist_name": "Tash Sultana",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1995-06-18",
+    "started_where": "Melbourne",
+    "source": "musicbrainz"
+  },
+  "Little Simz||": {
+    "artist_name": "Little Simz",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1994-02-23",
+    "started_where": "Islington",
+    "source": "musicbrainz"
+  },
+  "Obongjayar||": {
+    "artist_name": "Obongjayar",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": "1989-10-16",
+    "started_where": "Calabar",
+    "source": "musicbrainz"
+  },
+  "Moonchild Sanelly||": {
+    "artist_name": "Moonchild Sanelly",
+    "spotify_artist_id": null,
+    "type": "Person",
+    "started_when": null,
+    "started_where": "Port Elizabeth",
+    "source": "musicbrainz"
+  },
+  "Vulfpeck||": {
+    "artist_name": "Vulfpeck",
+    "spotify_artist_id": null,
+    "type": "Group",
+    "started_when": "2011",
+    "started_where": "Ann Arbor",
+    "source": "musicbrainz"
+  }
+}
